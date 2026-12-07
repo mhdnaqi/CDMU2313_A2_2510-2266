@@ -14,6 +14,8 @@ The system allows users to display, search, borrow and return books. It also pro
 Files Included
 - library_system_skeleton.py – Python program.
 - books.txt – Book records containing book ID, title, author and status.
+- README 
+- _pycache_
 
 How to Run the Program
 1. Make sure Python is installed.
