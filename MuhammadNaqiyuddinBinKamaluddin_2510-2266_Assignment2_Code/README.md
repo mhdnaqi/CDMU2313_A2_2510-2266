@@ -4,7 +4,7 @@ Student Information
 - Name: Muhammad Naqiyuddin Bin Kamaluddin
 - Student ID: 2510-2266
 - Course: CDMU2313 – Basic Programming for Designer
-- Assignment: Assignment 2 – Library Book Loan System
+- Assignment: 2 – Library Book Loan System
 
 Project Description
 This project is a menu driven University Library Book Loan System developed using Python.
